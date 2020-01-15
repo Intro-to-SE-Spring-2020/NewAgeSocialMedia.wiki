@@ -1,0 +1,63 @@
+# Sprint #1
+
+## Meeting #1
+
+**Topic:**
+* Introduce each other to the team
+* Set up Github environment
+* Assign roles
+* Figure out features to implement
+* Create tasks
+
+`Date:` Jan 14th, 2020 - Butler 101
+
+`Time:` **6:30 pm - 8 pm**
+
+Participants: All team members
+
+Discussion: This meeting was the first one after our teams had been assigned. We introduced each other and discussed past coding experience. We also discussed what we wanted on the website. 
+
+Name of Product: OkBoomer
+
+Elevator Pitch: OkBoomer provides a solution to navigating social media that allows for the simplest user experience online.
+
+Front End: CSS, React, Angular
+
+Back End: Python, C, C++
+
+Features: Compose a "BOOM", React to "BOOM", comment on a "BOOM", Subscribe to user, upload pictures(maybe),
+create an account, log in to an account, log out of an account, threads, change account settings, a search engine, database for user information, database for user posts, categories for multiple user posts, filter, direct messages, privacy for accounts (including blocking, making account private, etc), and vanishing posts (different from regular posts, a.k.a story), AI for categorizing posts, and feed functionality.
+
+Notes: Only users that you subscribe to you can view their posts on your feed or category option
+Possible Feature Upgrades: Location services,
+
+Cait: reimplementing the database from DCSP
+
+Tasks (first tasks take the least amount of time, last tasks take the most amount of time)
+0. Upload Pictures (done from Cait's DCSP)
+1. Create Account Database (done from Cait's DCSP)
+2. Logging in and out of the client (done from Cait's DCSP)
+3. Composing a "Boom"
+4. Reacting to a "Boom"
+5. Commenting on a "Boom"
+6. Creating Threads
+7. Subscribing to a user
+8. User's Personalized Feed
+9. Account Settings
+10. Direct Messages
+11. Story creations
+12. AI for clustering posts into categories for specialized functionality
+13. Feed functionality
+14. Search Engine
+
+Front-End:
+Profile, Dashboard, Booms, Pictures, Stories, All buttons, login page, creating posts/threads, DM Inbox, Search Engine, Feed Display, Account Settings Page, threads
+
+Back-End:
+Move string to database under category Boom, Move string to database under category Comment, Reactions are Integers, all memory handled in database, algorithms for basic searches, smart thread generation (AI), feed functionality, account settings management
+
+Project Lead: Jason Stein
+Backend Developers: Jason Stein, Jack Hannon
+Frontend Developers: Charmaine Beluso, Cait Kleinschmidt
+
+Making Wiki Pretty: Charmaine Beluso, Cait Kleinschmidt
