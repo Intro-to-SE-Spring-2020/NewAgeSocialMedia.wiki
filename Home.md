@@ -41,4 +41,9 @@ Profile, Dashboard, Booms, Pictures, Stories, All buttons, login page, creating 
 Back-End:
 Move string to database under category Boom, Move string to database under category Comment, Reactions are Integers, all memory handled in database, algorithms for basic searches, smart thread generation (AI), feed functionality, account settings management
 
+Project Lead: Jason Stein
+Backend Developers: Jason Stein, Jack Hannon
+Frontend Developers: Charmaine Beluso, Cait Kleinschmidt
+
+Making Wiki Pretty: Charmaine Beluso, Cait Kleinschmidt
 
