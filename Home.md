@@ -7,7 +7,7 @@ All discussion and documentation concerning the project can be found in this Git
 | Names               | GitHub username          | Student ID   | Job Description                     |
 | ------------------- |:------------------:      | :-----------:| :---------------------------------: |
 | Jason Stein         | `jss816`                 | jss816       | Project Lead/Back-End Developer     |
-| Jack Hannon         | `runujhkj`               |     | Back-End Developer                  |
+| Jack Hannon         | `runujhkj`               | jkh227       | Back-End Developer                  |
 | Charmaine Beluso    | `charbeluso`             | cbb336       | Front-End Developer                 |
 | Cait Kleinschmidt   | `caitthecaptain`         | cpk48        | Front-End Developer                 |
 
