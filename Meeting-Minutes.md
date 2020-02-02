@@ -61,3 +61,25 @@ Backend Developers: Jason Stein, Jack Hannon
 Frontend Developers: Charmaine Beluso, Cait Kleinschmidt
 
 Making Wiki Pretty: Charmaine Beluso, Cait Kleinschmidt
+
+
+## Meeting #2
+
+**Topic:**
+* Update on progress
+* Make sure that we have Sprint #1 requirements done
+
+`Date:` Jan 28th, 2020 - Butler 101
+
+`Time:` **6:30 pm - 7:15 pm**
+
+Participants: Jason, Jack, & Charmaine (Cait was out of town)
+
+Discussion: We discussed with our TA our project board and issues to make sure that we have all that we need to complete Sprint #1. We also finalized what front-end/back-end technologies we want to use.
+
+Front End: HTML, CSS, React.js
+
+Back End: Python
+
+Next Goal: Learn more about Github Pull Requests, finalize UI design, and start programming.
+
