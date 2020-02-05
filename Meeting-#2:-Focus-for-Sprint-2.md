@@ -11,4 +11,8 @@ Things to be done before meeting:
 -Design of user interface
 -Communicate with team before meeting date to determine how much work we have to finish upon meeting
 -Front-end will start the class diagram, back-end will finish it 
+-sequence diagrams addressed
 
+objectives for meeting:
+-get 50% of back end complete
+-finish the user stories
