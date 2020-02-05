@@ -96,8 +96,17 @@ Next Goal: Learn more about Github Pull Requests, finalize UI design, and start 
 Participants: Jason, Jack, Charmaine, & Cait
 
 Discussion: 
-* For Sprint #2, we will focus on a successful implementation of a BOOM, and a reaction to a BOOM. 
+* For Sprint #2, we will focus on a successful implementation of a BOOM and a reaction to a BOOM. 
 * XAMPP will be the server we will communicate with 1 machine for Server communication. Jack's PC will be utilized for this. 
+
+* Front-end:
+> - Deliver design layout for posting BOOM and reacting to BOOM
+> - Start the class diagram
+
+* Back-end:
+> - Implement the design
+> - Finish the class diagram & sequence diagrams
+
 * There is a meeting scheduled for 2/16 at 1 pm. 
 * Things to be done before the meeting: 
 > - 50% of front-end finished 
@@ -107,11 +116,3 @@ Discussion:
 * Objectives for the next meeting: 
 > - 50% of back-end complete
 > - Finish user stories
-
-* Front-end:
-> - Deliver design layout for posting BOOM and reacting to BOOM
-> - Start the class diagram
-
-* Back-end:
-> - Implement the design
-> - Finish the class diagram & sequence diagrams
