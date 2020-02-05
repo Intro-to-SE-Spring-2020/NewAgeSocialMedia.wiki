@@ -11,7 +11,7 @@
 
 `Date:` Jan 14th, 2020 - Butler 101
 
-`Time:` **6:30 pm - 8 pm**
+`Time:` **6:30 pm - 8:00 pm**
 
 Participants: All team members
 
@@ -83,3 +83,35 @@ Back End: Python
 
 Next Goal: Learn more about Github Pull Requests, finalize UI design, and start programming.
 
+## Meeting #3
+
+**Topic:**
+* Finish Sprint #1
+* Talk over Sprint #2
+
+`Date:` Feb 4th, 2020 - Butler 101
+
+`Time:` **6:30 pm - 8:00 pm**
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+Discussion: 
+* For Sprint #2, we will focus on a successful implementation of a BOOM, and a reaction to a BOOM. 
+* XAMPP will be the server we will communicate with 1 machine for Server communication. Jack's PC will be utilized for this. 
+* There is a meeting scheduled for 2/16 at 1 pm. 
+* Things to be done before the meeting: 
+- 50% of front-end finished 
+- Design of user interface 
+- Communicate with the team before the meeting date to determine how much work we have to finish upon meeting
+
+* Objectives for the next meeting: 
+- 50% of back-end complete
+- Finish user stories
+
+* Front-end:
+- Deliver design layout for posting BOOM and reacting to BOOM
+- Start the class diagram
+
+* Back-end:
+- Implement the design
+- Finish the class diagram & sequence diagrams
