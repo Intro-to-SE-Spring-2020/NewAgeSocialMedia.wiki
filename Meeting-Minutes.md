@@ -100,18 +100,18 @@ Discussion:
 * XAMPP will be the server we will communicate with 1 machine for Server communication. Jack's PC will be utilized for this. 
 * There is a meeting scheduled for 2/16 at 1 pm. 
 * Things to be done before the meeting: 
-- 50% of front-end finished 
-- Design of user interface 
-- Communicate with the team before the meeting date to determine how much work we have to finish upon meeting
+> - 50% of front-end finished 
+> - Design of user interface 
+> - Communicate with the team before the meeting date to determine how much work we have to finish upon meeting
 
 * Objectives for the next meeting: 
-- 50% of back-end complete
-- Finish user stories
+> - 50% of back-end complete
+> - Finish user stories
 
 * Front-end:
-- Deliver design layout for posting BOOM and reacting to BOOM
-- Start the class diagram
+> - Deliver design layout for posting BOOM and reacting to BOOM
+> - Start the class diagram
 
 * Back-end:
-- Implement the design
-- Finish the class diagram & sequence diagrams
+> - Implement the design
+> - Finish the class diagram & sequence diagrams
