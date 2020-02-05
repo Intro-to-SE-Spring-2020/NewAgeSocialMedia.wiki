@@ -116,3 +116,8 @@ Discussion:
 * Objectives for the next meeting: 
 > - 50% of back-end complete
 > - Finish user stories
+
+* Notes from TA:
+> - Class diagram & attributes for each class (draw.io is a good tool)
+> - Relationships between the classes
+> - Sequence diagrams for core user stories
