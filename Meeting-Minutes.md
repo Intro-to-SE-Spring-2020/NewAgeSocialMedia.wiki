@@ -121,3 +121,30 @@ Discussion:
 > - Class diagram & attributes for each class (draw.io is a good tool)
 > - Relationships between the classes
 > - Sequence diagrams for core user stories
+
+## Meeting #4
+
+**Topic:**
+* Updates on website development
+
+`Date:` Feb 11th, 2020 - Butler 101
+
+`Time:` **6:30 pm - 8:00 pm**
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+* Front-end:
+> - Added create-react-app base code to Github
+> - Created branches for the login/registration page and the profile page
+> - Finish UI pages
+
+* Back-end:
+> - Downloaded Django
+> - Figure out how to integrate React.js and Django
+
+* The next meeting time is changed to 2/16 at 5:30 pm. 
+
+* Objectives for the next meeting: 
+> - 50% of back-end complete
+> - Finish user stories
+> - Create diagrams
