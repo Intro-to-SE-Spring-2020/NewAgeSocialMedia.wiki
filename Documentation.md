@@ -2,6 +2,7 @@
 
 Frontend:
 * Sketches
+* Use Case Diagrams
 * UML/Class Diagrams
 * Relationships between Classes
 * Sequence Diagrams
