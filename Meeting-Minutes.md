@@ -162,6 +162,8 @@ Participants: Jack & Charmaine (Jason & Cait were out sick)
 
 Discussion: We did not have a meeting on Feb. 16th due to Jason being out of town and Cait being sick. We are planning on implementing Travis CI for automatic testing. We need to figure out how to create the database to work with the React.js code.
 
+* Downloaded Travis CI Files to Github Repository
+
 * Front-end:
 > - Cait: Convert the HTML & CSS code into React.js for the user registration & login pages
 > - Charmaine: Polish up the profile page and create BoomerBoard
@@ -173,4 +175,5 @@ Discussion: We did not have a meeting on Feb. 16th due to Jason being out of tow
 > - Finish User Story #1: Create a Post/Boom
 > - Finish User Story #2: React to a Post/Boom
 > - Finish Diagrams
-> - Get Travis CI
+> - All Members Need to Download Travis CI
+> - Create Test Cases for Travis CI
