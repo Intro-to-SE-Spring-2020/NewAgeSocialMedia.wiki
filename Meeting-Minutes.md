@@ -173,3 +173,4 @@ Discussion: We did not have a meeting on Feb. 16th due to Jason being out of tow
 > - Finish User Story #1: Create a Post/Boom
 > - Finish User Story #2: React to a Post/Boom
 > - Finish Diagrams
+> - Get Travis CI
