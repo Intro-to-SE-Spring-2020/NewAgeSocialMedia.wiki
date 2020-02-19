@@ -148,3 +148,28 @@ Participants: Jason, Jack, Charmaine, & Cait
 > - 50% of back-end complete
 > - Finish user stories
 > - Create diagrams
+
+## Meeting #5
+
+**Topic:**
+* Figure out the integration of frontend development with backend development
+
+`Date:` Feb 18th, 2020 - Butler 101
+
+`Time:` **6:30 pm - 8:00 pm**
+
+Participants: Jack & Charmaine (Jason & Cait were out sick)
+
+Discussion: We did not have a meeting on Feb. 16th due to Jason being out of town and Cait being sick. We are planning on implementing Travis CI for automatic testing. We need to figure out how to create the database to work with the React.js code.
+
+* Front-end:
+> - Cait: Convert the HTML & CSS code into React.js for the user registration & login pages
+> - Charmaine: Polish up the profile page and create BoomerBoard
+
+* Back-end:
+> - Create a database to work with React.js
+
+* Overall Team Objectives: 
+> - Finish User Story #1: Create a Post/Boom
+> - Finish User Story #2: React to a Post/Boom
+> - Finish Diagrams
