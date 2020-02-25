@@ -17,3 +17,14 @@ Fullstack:
 * Requirements Documentation (for installation of packages)
 * makefile (executable)
 
+## Class Diagram 
+![profile page class diagram](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/Sprint%202%20Class%20Diagram.png)
+
+## Sequence Diagram for User Story #1: Post a Boom
+![seq diagram 1](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/PostBoom%20Sequence%20Diagram.png)
+
+## Sequence Diagram for User Story #2: React to a Boom
+![seq diagram 2](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/ReactBoom%20Sequence%20Diagram.png)
+
+## Sequence Diagram for User Story #3: Follow a User
+![seq diagram 3](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/FollowUser%20Sequence%20Diagram.png)
