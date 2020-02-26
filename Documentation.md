@@ -19,6 +19,8 @@ Fullstack:
 
 ## Class Diagram 
 ![profile page class diagram](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/Sprint%202%20Class%20Diagram.png)
+## 
+![okboomer class diagram](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/OkBoomer%20class%20diagram(1).png)
 
 ## Sequence Diagram for User Story #1: Post a Boom
 ![seq diagram 1](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/PostBoom%20Sequence%20Diagram.png)
