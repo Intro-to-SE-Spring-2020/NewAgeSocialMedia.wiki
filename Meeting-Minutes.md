@@ -177,3 +177,54 @@ Discussion: We did not have a meeting on Feb. 16th due to Jason being out of tow
 > - Finish Diagrams
 > - All Members Need to Download Travis CI
 > - Create Test Cases for Travis CI
+
+## Meeting #6
+
+**Topic:**
+* Finish Sprint #2
+
+`Date:` Feb 25th, 2020 - Butler 101
+
+`Time:` **6:30 pm - 8:00 pm**
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+Discussion: Figure out how to connect the backend to the frontend. Show the TA our Sprint #2 files.
+
+* Front-end:
+> - Pages to create next: profile page, "different user" page, notifications page, & DM's page.
+> - Create dummy data for pages so that they are ready when the backend in ready.
+
+
+* Back-end:
+> - Create a database to work with React.js
+> - Stop using Twitter Stream
+> - Figure out how to make Django work with React.js
+
+* Overall Team Objectives: 
+> - Get the frontend and backend to work together
+
+## Meeting #7
+
+**Topic:**
+* Figure out responsibilities for Sprint #3
+
+`Date:` March 3rd, 2020 - Butler 101
+
+`Time:` **6:30 pm - 8:00 pm**
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+Discussion: Start Sprint #3
+
+* Front-end:
+> - Cait: Notifications Page & DM's Page
+> - Charmaine: Profile Page & "Different User" Page
+> - Create dummy data for pages so that they are ready when the backend is ready
+
+* Back-end:
+> - Create a database to work with React.js
+> - Figure out how to make Django work with React.js
+
+* Overall Team Objectives: 
+> - Get the frontend and backend to work together
