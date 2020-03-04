@@ -219,12 +219,31 @@ Discussion: Start Sprint #3
 
 * Front-end:
 > - Cait: Notifications Page & DM's Page
-> - Charmaine: Profile Page & "Different User" Page
+> - Charmaine: Profile Page & "Different User" Page / Create a milestone/user stories for Sprint 4
 > - Create dummy data for pages so that they are ready when the backend is ready
+> - Create test cases
+> - Create class diagrams for each page
+> - Clean up code
+> - Document/comment all your code
 
 * Back-end:
 > - Create a database to work with React.js
 > - Figure out how to make Django work with React.js
+> - Create test cases
+> - Create class diagrams
+> - Clean up code
+> - Document/comment all your code
 
-* Overall Team Objectives: 
+* Overall Team Objectives for Sprint #3: 
 > - Get the frontend and backend to work together
+> - Finish 3 Core Features
+> - Document the issues about the additional feature with risk & priority & story points for user stories
+(label them or write sth inside the issue)
+> - Create a milestone/user stories for Sprint 4
+> - Create more class diagrams
+> - Clean up code
+> - Create test files
+> - Acceptance testing for every user story (even for the US in prior Sprints) for all core features
+
+
+
