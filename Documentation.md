@@ -17,9 +17,19 @@ Fullstack:
 * Requirements Documentation (for installation of packages)
 * makefile (executable)
 
+## Initial Frontend Sketches
+**Initial Login Page UI Sketch**
+![login page ui sketch](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/login_registration_ui.png)
+##
+**Initial Profile Page UI Sketch**
+![profile page ui sketch](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/profilepage_feed_ui.png)
+
+
 ## Class Diagram 
+**Frontend**
 ![profile page class diagram](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/Sprint%202%20Class%20Diagram.png)
-## 
+##
+**Backend**
 ![okboomer class diagram](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/OkBoomer%20class%20diagram(1).png)
 
 ## Sequence Diagram for User Story #1: Post a Boom
