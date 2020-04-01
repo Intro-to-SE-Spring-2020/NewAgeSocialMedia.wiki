@@ -245,5 +245,25 @@ Discussion: Start Sprint #3
 > - Create test files
 > - Acceptance testing for every user story (even for the US in prior Sprints) for all core features
 
+## Meeting #8
 
+**Topic:**
+* Figure out how to integrate frontend with backend
+
+`Date:` March 31st, 2020 - Our Respective Homes
+
+`Time:` N/A - Discord Chat App
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+Discussion: Figure out deliverables for Sprint #3
+
+* Sprint #3 Deliverables
+> - Test Plan
+> - Finish 3 Core Features
+> - Clean Github Respository
+> - Create Test Files
+> - Document the issues about the additional feature with risk & priority & story points for user stories
+(label them or write sth inside the issue)
+> - Create a milestone/user stories for Sprint 4
 
