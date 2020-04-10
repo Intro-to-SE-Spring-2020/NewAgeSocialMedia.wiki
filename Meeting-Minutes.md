@@ -267,3 +267,24 @@ Discussion: Figure out deliverables for Sprint #3
 (label them or write sth inside the issue)
 > - Create a milestone/user stories for Sprint 4
 
+## Meeting #9
+
+**Topic:**
+* Discuss Sprint 3 Grade & Sprint 4 Deliverables
+
+`Date:` April 4th, 2020 - Our Respective Homes
+
+`Time:` N/A - WebEx
+
+Participants: Jason, Jack, & Charmaine
+
+Discussion: Sprint 3 Grade & Sprint 4 Deliverables
+
+* Sprint #4 Deliverables
+> - Clean Github Repository
+> - Fix Test Cases with CI
+> - Self-Assessment Document
+> - Create Packages
+> - Follow Test Plan
+
+
