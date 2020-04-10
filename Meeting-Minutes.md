@@ -282,9 +282,20 @@ Discussion: Sprint 3 Grade & Sprint 4 Deliverables
 
 * Sprint #4 Deliverables
 > - Clean Github Repository
+> - Follow Test Plan
 > - Fix Test Cases with CI
 > - Self-Assessment Document
 > - Create Packages
-> - Follow Test Plan
 
+## Meeting #10
 
+**Topic:**
+* Finish Sprint 4 Deliverables
+
+`Date:` April 10th, 2020 - Our Respective Homes
+
+`Time:` N/A - Discord
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+Discussion: Sprint 4 & Coronavirus
