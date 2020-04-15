@@ -17,6 +17,9 @@ Fullstack:
 * Requirements Documentation (for installation of packages)
 * makefile (executable)
 
+Coding Style:
+* We followed the standard style of CSS and Javascript to write our React.js code and inline CSS styles.
+
 ## Initial Frontend Sketches
 **Initial Login Page UI Sketch**
 ![login page ui sketch](https://github.com/Intro-to-SE-Spring-2020/NewAgeSocialMedia/blob/master/login_registration_ui.png)
