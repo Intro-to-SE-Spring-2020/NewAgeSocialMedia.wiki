@@ -299,3 +299,16 @@ Discussion: Sprint 3 Grade & Sprint 4 Deliverables
 Participants: Jason, Jack, Charmaine, & Cait
 
 Discussion: Sprint 4 & Coronavirus
+
+## Meeting #11
+
+**Topic:**
+* Finish Sprint 4 Deliverables
+
+`Date:` April 14th, 2020 - Our Respective Homes
+
+`Time:` N/A - Discord
+
+Participants: Jason, Jack, Charmaine, & Cait
+
+Discussion: Test Report & Video Demo
